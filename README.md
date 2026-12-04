@@ -1,6 +1,6 @@
-# Shifto — 社内業務管理プラットフォーム
+# テックパートナー株式会社 — 社内業務管理プラットフォーム
 
-Issue #197（[iamcheyan/chezmoi#197](https://github.com/iamcheyan/chezmoi/issues/197)）向けに作成した、IT派遣会社向け社内業務管理プラットフォームのフロントエンドプロトタイプです。
+Issue #197向けに作成した、テックパートナー株式会社の社内業務管理プラットフォームのフロントエンドプロトタイプです。公式サイトの公開情報を会社紹介・サービス内容・問い合わせ先の参照に使っています。
 
 ## 特徴
 
@@ -9,6 +9,20 @@ Issue #197（[iamcheyan/chezmoi#197](https://github.com/iamcheyan/chezmoi/issues
 - 検索・フィルター、詳細モーダル、Mock保存、Toast、ログアウトを実装
 - 1280pxデスクトップと390pxモバイルに対応
 - GitHub Pages向けの `CNAME` を同梱
+- 公式サイト公開情報：SES・ITエンジニア派遣、システム開発、インフラ構築・運用、テスト・品質保証、Mission「ITで、人と企業の可能性を広げる」
+
+## 公開情報とMockの範囲
+
+参照した公開ページ：
+
+- https://tp0123.com/
+- https://tp0123.com/business.html
+- https://tp0123.com/philosophy.html
+- https://tp0123.com/company.html
+- https://tp0123.com/contact.html
+- https://tp0123.com/recruit.html
+
+会社名、サービス領域、Mission、所在地、問い合わせメールは上記の公開ページに掲載された情報です。技術者名、顧客名、案件、単価、勤怠、承認、財務数値、通知、履歴書カードはすべてプロトタイプ用のMockデータです。ログインは表示上のデモ門戸であり、認証やデータ保存はありません。
 
 ## ローカル確認
 
@@ -24,4 +38,4 @@ python3 -m http.server 4173
 
 ## デプロイ
 
-GitHub Pagesで `main` ブランチのルートを公開する構成です。カスタムドメインは `CNAME` に `oa.iamcheyan.com` を指定しています。
+GitHub Pagesで `main` ブランチのルートを公開する構成です。カスタムドメインはルートの `CNAME` ファイルで指定しています。
